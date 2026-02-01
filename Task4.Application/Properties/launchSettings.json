@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "Task4.Application": {
+      "commandName": "Project",
+      "workingDirectory": "C:\\Users\\ilyad\\Downloads\\task4gen\\Task4"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+<Solution>
+  <Project Path="docker-compose.dcproj">
+    <Build />
+  </Project>
+  <Project Path="Task4.Application/Task4.Application.csproj" />
+  <Project Path="Task4.Domain/Task4.Domain.csproj" />
+  <Project Path="Task4.Infrastructure/Task4.Infrastructure.csproj" />
+  <Project Path="Task4.Persistence/Task4.Persistence.csproj" />
+  <Project Path="Task4/Task4.csproj" />
+</Solution>

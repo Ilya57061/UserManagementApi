@@ -1,0 +1,25 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: appdb
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5432:5432"
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+
+  task4:
+    build:
+      context: .
+      dockerfile: Task4/Dockerfile
+    depends_on:
+      - db
+    environment:
+      ConnectionStrings__Db: ""
+    ports:
+      - "8080:8080"
+
+volumes:
+  pg_data:
